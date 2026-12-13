@@ -2,6 +2,12 @@
 
 An end-to-end **CodeAlpha** Data Science & Machine Learning project that forecasts product **Sales** from advertising expenditure across **TV**, **Radio**, and **Newspaper** channels, delivered through a modern SaaS-style **Streamlit** analytics dashboard.
 
+**Live Demo:**  
+https://salesiq-sales-prediction-dashboard-lt92e2vhxrmkulvhnyibmk.streamlit.app
+
+**GitHub Repository:**  
+https://github.com/Nitthyaa/salesiq-sales-prediction-dashboard
+
 ---
 
 ## Project Overview
@@ -95,6 +101,28 @@ Random Forest Regressor was selected because it reduced MAE and RMSE by more tha
 - **Model Performance:** Side-by-side metrics table, interactive comparison chart, Actual vs Predicted plot, and Residual plot.
 - **Business Insights:** Channel correlation KPIs, interactive scatter explorer, and marketing takeaways with correlation-vs-causation guidance.
 - **About Project:** Architecture, technologies, dataset details, and ML workflow summary.
+
+---
+
+## Dashboard Screenshots
+
+### 1. Overview Dashboard
+![SalesIQ Overview](screenshots/overview.png)
+
+### 2. Sales Prediction
+![Sales Prediction](screenshots/sales-prediction.png)
+
+### 3. Model Performance
+![Model Performance](screenshots/model-performance.png)
+
+### 4. Model Performance Details
+![Model Performance Details](screenshots/model-performance-details.png)
+
+### 5. Business Insights
+![Business Insights](screenshots/business-insights.png)
+
+### 6. About Project
+![About Project](screenshots/about-project.png)
 
 ---
 
