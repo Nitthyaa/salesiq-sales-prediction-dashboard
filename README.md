@@ -28,13 +28,6 @@ Marketing teams allocate budgets across multiple advertising channels without al
 - **Records & Features:** `200` market observations with `TV`, `Radio`, `Newspaper` advertising budgets and `Sales` (in thousand units).
 - **Redistribution Note:** Because the Kaggle dataset does not specify an open-source redistribution license (such as CC0 or MIT), the raw and cleaned CSV files (`dataset/*.csv`) are excluded from this public repository via `.gitignore`.
 
-### How to Set Up the Dataset Locally (to re-run EDA or training)
-1. Download `Advertising.csv` from the [Kaggle dataset page](https://www.kaggle.com/datasets/bumba5341/advertisingcsv).
-2. Place it at `dataset/Advertising.csv`.
-3. Generate `dataset/Advertising_cleaned.csv` by removing the `Unnamed: 0` index column, then run `python src/eda.py` and `python src/train_model.py`.
-
-*(Note: The pre-trained model `models/best_sales_model.pkl` and summary artifacts are included so the Streamlit dashboard runs immediately without needing the raw CSVs.)*
-
 ---
 
 ## Technologies Used
@@ -107,44 +100,4 @@ Key generated plots included in `visualizations/`:
 
 ---
 
-## Installation Instructions (Ubuntu)
-
-```bash
-# 1. Clone the repository
-git clone <your-repo-url>
-cd "Sales Prediction Using Python"
-
-# 2. Create and activate a virtual environment
-python3 -m venv venv
-source venv/bin/activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-```
-
----
-
-## How to Run Locally
-
-```bash
-source venv/bin/activate
-streamlit run app.py
-```
-
-Open the local URL displayed in the terminal (typically `http://localhost:8501`).
-
----
-
-## Deployment Instructions (Streamlit Community Cloud)
-1. Push this repository (without `venv/` or `dataset/*.csv`) to GitHub.
-2. Sign in to [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Click **New app**, select your GitHub repository and `main` branch, and set **Main file path** to `app.py`.
-4. Click **Deploy**. Streamlit Cloud will install packages from `requirements.txt` and apply `.streamlit/config.toml` automatically.
-
----
-
-## Future Improvements
-- Add hyperparameter tuning (`GridSearchCV` / `RandomizedSearchCV`) and cross-validation.
-- Support batch CSV upload in the dashboard for multi-market forecasting.
-- Incorporate seasonality or regional market features when richer datasets are available.
-- Add automated unit tests in CI/CD via GitHub Actions.
+ia GitHub Actions.
