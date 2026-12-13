@@ -3,7 +3,7 @@
 An end-to-end **CodeAlpha** Data Science & Machine Learning project that forecasts product **Sales** from advertising expenditure across **TV**, **Radio**, and **Newspaper** channels, delivered through a modern SaaS-style **Streamlit** analytics dashboard.
 
 **Live Demo:**  
-https://salesiq-sales-prediction-dashboard-lt92e2vhxrmkulvhnyibmk.streamlit.app
+https://salesiq-dashboard.streamlit.app/
 
 **GitHub Repository:**  
 https://github.com/Nitthyaa/salesiq-sales-prediction-dashboard
