@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Dataset CSVs (excluded due to unclear Kaggle redistribution license; see README.md)
+dataset/*.csv
+
+# Temporary & OS/IDE files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
